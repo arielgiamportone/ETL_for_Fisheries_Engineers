@@ -122,8 +122,8 @@ Actualmente necesitamos ayuda en:
 
 Si tienes dudas sobre cómo contribuir:
 - Abre un issue con la etiqueta `question`
-- Contacta en nuestro Discord (próximamente)
-- Envía un email a: fisheries.ai@comunidad.com
+- Únete al grupo de la comunidad: https://github.com/PesquerosEnIA
+- Escribe a Pesqueros en IA por LinkedIn: https://www.linkedin.com/company/pesqueros-en-ia/
 
 ## 🙏 Reconocimientos
 

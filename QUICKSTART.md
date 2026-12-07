@@ -8,7 +8,7 @@
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/tu-usuario/ETL_for_Fisheries_Engineers.git
+git clone https://github.com/arielgiamportone/ETL_for_Fisheries_Engineers.git
 cd ETL_for_Fisheries_Engineers
 
 # 2. Crear y activar entorno virtual
@@ -135,9 +135,9 @@ Una vez que todo funcione:
 
 ## 💬 ¿Necesitas Ayuda?
 
-- 📧 Email: fisheries.ai@comunidad.com
-- 💬 Discord: [Próximamente]
-- 🐙 Issues: [GitHub Issues](https://github.com/tu-usuario/ETL_for_Fisheries_Engineers/issues)
+- 💼 LinkedIn: [Pesqueros en IA](https://www.linkedin.com/company/pesqueros-en-ia/)
+- 🎥 YouTube: [@pesquerosenIA](https://www.youtube.com/@pesquerosenIA)
+- 🐙 Issues: [GitHub Issues](https://github.com/arielgiamportone/ETL_for_Fisheries_Engineers/issues)
 
 ## 🎯 Checklist de Instalación
 

@@ -36,7 +36,7 @@ Este código de conducta aplica tanto a espacios del proyecto como a espacios p�
 
 ## Aplicación
 
-Instancias de comportamiento abusivo, acosador o inaceptable de otro modo podrán ser reportadas a los líderes de la comunidad responsables del cumplimiento a través de fisheries.ai@comunidad.com.
+Instancias de comportamiento abusivo, acosador o inaceptable de otro modo podrán ser reportadas a los líderes de la comunidad responsables del cumplimiento abriendo un issue en https://github.com/arielgiamportone/ETL_for_Fisheries_Engineers/issues o escribiendo a Pesqueros en IA por LinkedIn (https://www.linkedin.com/company/pesqueros-en-ia/).
 
 Todas las quejas serán evaluadas e investigadas de una manera puntual y justa.
 

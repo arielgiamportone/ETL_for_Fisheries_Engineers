@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: >-
+  Si usás este trabajo, citalo con estos metadatos.
+  If you use this work, please cite it using these metadata.
+type: software
+title: "ETL for Fisheries Engineers: a hands-on guide to extract, transform and load fisheries data with Python"
+authors:
+  - family-names: Giamportone
+    given-names: Ariel Luján
+    orcid: "https://orcid.org/0009-0000-1607-9743"
+version: 1.0.0
+date-released: "2026-01-07"
+license: GPL-3.0
+repository-code: "https://github.com/arielgiamportone/ETL_for_Fisheries_Engineers"
+keywords:
+  - "ETL"
+  - "fisheries"
+  - "data engineering"
+  - "education"
+  - "Pesqueros en IA"
